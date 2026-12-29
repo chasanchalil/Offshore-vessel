@@ -974,22 +974,22 @@
    "eta": "24/11 09:01 UTC"
   },
   "257016000": {
-   "ts_utc": "2026-12-29T08:05:12Z",
-   "lat": 58.140397,
-   "lon": 7.98852,
+   "ts_utc": "2026-12-29T15:59:13Z",
+   "lat": 58.140392,
+   "lon": 7.98853,
    "sog": 0.0,
    "cog": 46.7,
    "heading": 209.0,
    "nav_status": 5,
    "weather": {
-    "ts_utc": "2026-12-29T07:15:00Z",
-    "wind_ms": 4.5,
-    "gust_ms": 10.4,
-    "wind_dir": 283,
-    "hs_m": 1.06,
-    "tp_s": 5.35,
-    "wave_dir": 233,
-    "swell_m": 0.72
+    "ts_utc": "2026-12-29T16:00:00Z",
+    "wind_ms": 4.3,
+    "gust_ms": 9.0,
+    "wind_dir": 259,
+    "hs_m": 0.96,
+    "tp_s": 5.45,
+    "wave_dir": 228,
+    "swell_m": 0.78
    },
    "ais_name": "NKT VICTORIA",
    "imo": "9791016",
@@ -1172,11 +1172,11 @@
   }
  },
  "last_weather": {
-  "utc": "2026-12-29T07:15:00Z",
+  "utc": "2026-12-29T16:00:00Z",
   "points": 1
  },
  "last_run": {
-  "utc": "2026-12-29T08:05:33Z",
+  "utc": "2026-12-29T16:00:00Z",
   "received": 1,
   "tracked": 45,
   "ever_seen": 42,
